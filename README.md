@@ -22,7 +22,7 @@ A small number of interviews have been completed with Health Care professionals 
 
 The Indoor Positioning System was written in Python using the opencv libaries for image processing.
 
-## [Thesis](https://github.com/tS7hKamAYL84j91/Infrared-IPS/blob/master/FPR_brownjames_09213656_v1.pdf)
+## [Thesis](docs/thesis/04-Thesis.md)
 
 The thesis explains much of the theory behind the code and provides and overview of the class models and software patterns employed.
 
